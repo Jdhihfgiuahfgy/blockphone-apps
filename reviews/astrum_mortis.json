@@ -1,6 +1,15 @@
 {
  "reviews": [
   {
+   "uuid": "squeezypeep",
+   "player": "SqueezyPeep",
+   "stars": 5,
+   "text": "приложение топ глава клана кинул в чс прост так. не советую",
+   "version": "1.2",
+   "time": 1796994116319,
+   "ip": "bfcf071d5a0b8b0ecba28f3a"
+  },
+  {
    "uuid": "jdhihfgiuahfgy",
    "player": "Jdhihfgiuahfgy",
    "stars": 5,
