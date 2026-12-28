@@ -81,6 +81,22 @@
       "sha256": "687b73de49db5dd785150d53548f1770b0d3717f148f335306a4b4e0141ce46f",
       "category": "games",
       "icon": "icons/racing.png"
+    },
+    {
+      "id": "skyreturn",
+      "name": "Sky Return",
+      "version": "0.4.2",
+      "author": "",
+      "description": "",
+      "permissions": [
+        "music",
+        "storage"
+      ],
+      "download": "apps/skyreturn.zip",
+      "size": 394398,
+      "sha256": "24d03dec01edcb0cf7fefd4c4e1fb387c3214bdfa07fd294461b3d0a6abd286f",
+      "category": "games",
+      "uid": "bpqk3u4w2mcj"
     }
   ]
 }
