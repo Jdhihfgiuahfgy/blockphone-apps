@@ -1,6 +1,15 @@
 {
  "reviews": [
   {
+   "uuid": "1kkazzu",
+   "player": "1kkazzu",
+   "stars": 1,
+   "text": "Залупа конская",
+   "version": "2.2.1",
+   "time": 1798822285691,
+   "ip": "2958e66f984bf8b89b66f156"
+  },
+  {
    "uuid": "ron_in",
    "player": "Ron_in",
    "stars": 1,
